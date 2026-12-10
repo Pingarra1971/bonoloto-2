@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-10T10:34:28.599829+00:00",
-  "fecha_sorteo": "2026-12-10",
+  "generado": "2026-12-10T20:52:46.793703+00:00",
+  "fecha_sorteo": "2026-12-11",
   "total_historico": 4292,
   "estadisticas": [
     {
@@ -459,242 +459,7 @@
     "reintegro": 0,
     "bote": 0
   },
-  "evaluacion": {
-    "fecha_sorteo": "2026-12-09",
-    "numeros_ganadores": [
-      2,
-      3,
-      17,
-      28,
-      40,
-      46
-    ],
-    "complementario": 33,
-    "reintegro": 0,
-    "predicciones": [
-      {
-        "numeros": [
-          9,
-          16,
-          22,
-          24,
-          37,
-          41
-        ],
-        "aciertos": 0
-      },
-      {
-        "numeros": [
-          10,
-          16,
-          25,
-          36,
-          37,
-          49
-        ],
-        "aciertos": 0
-      },
-      {
-        "numeros": [
-          5,
-          16,
-          22,
-          25,
-          36,
-          41
-        ],
-        "aciertos": 0
-      },
-      {
-        "numeros": [
-          8,
-          16,
-          23,
-          24,
-          37,
-          41
-        ],
-        "aciertos": 0
-      },
-      {
-        "numeros": [
-          10,
-          16,
-          24,
-          25,
-          37,
-          41
-        ],
-        "aciertos": 0
-      },
-      {
-        "numeros": [
-          10,
-          18,
-          25,
-          37,
-          41,
-          46
-        ],
-        "aciertos": 1
-      },
-      {
-        "numeros": [
-          1,
-          15,
-          16,
-          22,
-          37,
-          46
-        ],
-        "aciertos": 1
-      },
-      {
-        "numeros": [
-          3,
-          12,
-          22,
-          24,
-          37,
-          41
-        ],
-        "aciertos": 1
-      },
-      {
-        "numeros": [
-          9,
-          13,
-          22,
-          24,
-          36,
-          41
-        ],
-        "aciertos": 0
-      },
-      {
-        "numeros": [
-          9,
-          18,
-          24,
-          25,
-          40,
-          41
-        ],
-        "aciertos": 1
-      },
-      {
-        "numeros": [
-          16,
-          22,
-          24,
-          36,
-          41,
-          46
-        ],
-        "aciertos": 1
-      },
-      {
-        "numeros": [
-          3,
-          16,
-          22,
-          23,
-          37,
-          42
-        ],
-        "aciertos": 1
-      },
-      {
-        "numeros": [
-          16,
-          22,
-          24,
-          25,
-          37,
-          49
-        ],
-        "aciertos": 0
-      },
-      {
-        "numeros": [
-          16,
-          22,
-          25,
-          30,
-          37,
-          41
-        ],
-        "aciertos": 0
-      },
-      {
-        "numeros": [
-          9,
-          16,
-          24,
-          25,
-          36,
-          45
-        ],
-        "aciertos": 0
-      },
-      {
-        "numeros": [
-          22,
-          24,
-          25,
-          37,
-          41,
-          46
-        ],
-        "aciertos": 1
-      },
-      {
-        "numeros": [
-          16,
-          24,
-          25,
-          30,
-          36,
-          37
-        ],
-        "aciertos": 0
-      },
-      {
-        "numeros": [
-          5,
-          18,
-          22,
-          25,
-          37,
-          42
-        ],
-        "aciertos": 0
-      },
-      {
-        "numeros": [
-          16,
-          18,
-          22,
-          25,
-          36,
-          37
-        ],
-        "aciertos": 0
-      },
-      {
-        "numeros": [
-          22,
-          24,
-          35,
-          36,
-          37,
-          41
-        ],
-        "aciertos": 0
-      }
-    ],
-    "mejor_aciertos": 1
-  },
+  "evaluacion": null,
   "track_record": {
     "n_sorteos": 76,
     "media_mejor": 1.93,
@@ -959,371 +724,336 @@
         37,
         46
       ],
-      "indice_confianza": 86.64,
-      "ic_inferior": 85.6,
+      "indice_confianza": 85.98,
+      "ic_inferior": 85.4,
       "ic_superior": 100.0,
-      "fecha_generacion": "2026-12-10T10:34:06.273888+00:00",
+      "fecha_generacion": "2026-12-10T20:52:20.092744+00:00",
       "pesos_por_algoritmo": {
-        "entropia": 0.0614,
-        "hot_cold_bias": 0.1074,
-        "covarianza": 0.0613,
-        "lstm": 0.0778,
-        "transformer": 0.0829,
-        "markov": 0.0663,
-        "bayesiano": 0.0716,
-        "xgboost": 0.0775,
-        "reinforcement_learning": 0.1146,
-        "monte_carlo": 0.0589
+        "entropia": 0.0583,
+        "hot_cold_bias": 0.1079,
+        "covarianza": 0.0604,
+        "lstm": 0.0765,
+        "transformer": 0.0885,
+        "markov": 0.0685,
+        "bayesiano": 0.069,
+        "xgboost": 0.0827,
+        "reinforcement_learning": 0.1151,
+        "monte_carlo": 0.058
       },
       "objetivos_nsga2": [
-        0.9414211659985031,
+        0.9322504298993602,
         1.0,
         0.9814814814814815,
         1.0
       ],
-      "score_pareto": 0.9729,
+      "score_pareto": 0.9692,
+      "penalizacion": 0.0,
+      "premio_esperado_relativo": 1.0
+    },
+    {
+      "numeros": [
+        2,
+        9,
+        16,
+        25,
+        37,
+        46
+      ],
+      "indice_confianza": 82.6,
+      "ic_inferior": 82.1,
+      "ic_superior": 98.8,
+      "fecha_generacion": "2026-12-10T20:52:20.092787+00:00",
+      "pesos_por_algoritmo": {
+        "entropia": 0.0583,
+        "hot_cold_bias": 0.1079,
+        "covarianza": 0.0604,
+        "lstm": 0.0765,
+        "transformer": 0.0885,
+        "markov": 0.0685,
+        "bayesiano": 0.069,
+        "xgboost": 0.0827,
+        "reinforcement_learning": 0.1151,
+        "monte_carlo": 0.058
+      },
+      "objetivos_nsga2": [
+        0.9329983609993051,
+        1.0,
+        0.95,
+        0.6
+      ],
+      "score_pareto": 0.8832,
       "penalizacion": 0.0,
       "premio_esperado_relativo": 1.0
     },
     {
       "numeros": [
         9,
+        15,
         16,
-        25,
-        28,
+        22,
         37,
         46
       ],
-      "indice_confianza": 84.27,
-      "ic_inferior": 85.9,
-      "ic_superior": 100.0,
-      "fecha_generacion": "2026-12-10T10:34:06.273925+00:00",
+      "indice_confianza": 82.57,
+      "ic_inferior": 82.6,
+      "ic_superior": 98.6,
+      "fecha_generacion": "2026-12-10T20:52:20.092808+00:00",
       "pesos_por_algoritmo": {
-        "entropia": 0.0614,
-        "hot_cold_bias": 0.1074,
-        "covarianza": 0.0613,
-        "lstm": 0.0778,
-        "transformer": 0.0829,
-        "markov": 0.0663,
-        "bayesiano": 0.0716,
-        "xgboost": 0.0775,
-        "reinforcement_learning": 0.1146,
-        "monte_carlo": 0.0589
+        "entropia": 0.0583,
+        "hot_cold_bias": 0.1079,
+        "covarianza": 0.0604,
+        "lstm": 0.0765,
+        "transformer": 0.0885,
+        "markov": 0.0685,
+        "bayesiano": 0.069,
+        "xgboost": 0.0827,
+        "reinforcement_learning": 0.1151,
+        "monte_carlo": 0.058
       },
       "objetivos_nsga2": [
-        0.9460039770054968,
+        0.9318844490426467,
         1.0,
-        0.87,
+        0.99,
         0.6
       ],
-      "score_pareto": 0.8724,
+      "score_pareto": 0.8908,
       "penalizacion": 0.0,
-      "premio_esperado_relativo": 1.0
+      "premio_esperado_relativo": 0.972
+    },
+    {
+      "numeros": [
+        2,
+        13,
+        25,
+        36,
+        37,
+        46
+      ],
+      "indice_confianza": 82.41,
+      "ic_inferior": 82.8,
+      "ic_superior": 98.6,
+      "fecha_generacion": "2026-12-10T20:52:20.092828+00:00",
+      "pesos_por_algoritmo": {
+        "entropia": 0.0583,
+        "hot_cold_bias": 0.1079,
+        "covarianza": 0.0604,
+        "lstm": 0.0765,
+        "transformer": 0.0885,
+        "markov": 0.0685,
+        "bayesiano": 0.069,
+        "xgboost": 0.0827,
+        "reinforcement_learning": 0.1151,
+        "monte_carlo": 0.058
+      },
+      "objetivos_nsga2": [
+        0.9168531629799523,
+        0.6666666666666667,
+        1.0,
+        1.0
+      ],
+      "score_pareto": 0.9001,
+      "penalizacion": 0.0,
+      "premio_esperado_relativo": 1.005
     },
     {
       "numeros": [
         1,
         16,
-        25,
-        33,
-        36,
-        46
+        28,
+        37,
+        40,
+        47
       ],
-      "indice_confianza": 84.09,
-      "ic_inferior": 83.5,
-      "ic_superior": 99.2,
-      "fecha_generacion": "2026-12-10T10:34:06.273940+00:00",
+      "indice_confianza": 82.34,
+      "ic_inferior": 79.7,
+      "ic_superior": 96.8,
+      "fecha_generacion": "2026-12-10T20:52:20.092846+00:00",
       "pesos_por_algoritmo": {
-        "entropia": 0.0614,
-        "hot_cold_bias": 0.1074,
-        "covarianza": 0.0613,
-        "lstm": 0.0778,
-        "transformer": 0.0829,
-        "markov": 0.0663,
-        "bayesiano": 0.0716,
-        "xgboost": 0.0775,
-        "reinforcement_learning": 0.1146,
-        "monte_carlo": 0.0589
+        "entropia": 0.0583,
+        "hot_cold_bias": 0.1079,
+        "covarianza": 0.0604,
+        "lstm": 0.0765,
+        "transformer": 0.0885,
+        "markov": 0.0685,
+        "bayesiano": 0.069,
+        "xgboost": 0.0827,
+        "reinforcement_learning": 0.1151,
+        "monte_carlo": 0.058
       },
       "objetivos_nsga2": [
-        0.944969911627782,
+        0.9308778990745425,
         1.0,
         0.99,
-        0.6
+        0.8
       ],
-      "score_pareto": 0.896,
+      "score_pareto": 0.9304,
       "penalizacion": 0.0,
       "premio_esperado_relativo": 1.034
     },
     {
       "numeros": [
-        9,
+        10,
+        13,
         16,
         25,
-        33,
-        40,
-        42
+        37,
+        46
       ],
-      "indice_confianza": 82.78,
-      "ic_inferior": 82.2,
-      "ic_superior": 97.6,
-      "fecha_generacion": "2026-12-10T10:34:06.273954+00:00",
+      "indice_confianza": 81.51,
+      "ic_inferior": 82.5,
+      "ic_superior": 98.5,
+      "fecha_generacion": "2026-12-10T20:52:20.092863+00:00",
       "pesos_por_algoritmo": {
-        "entropia": 0.0614,
-        "hot_cold_bias": 0.1074,
-        "covarianza": 0.0613,
-        "lstm": 0.0778,
-        "transformer": 0.0829,
-        "markov": 0.0663,
-        "bayesiano": 0.0716,
-        "xgboost": 0.0775,
-        "reinforcement_learning": 0.1146,
-        "monte_carlo": 0.0589
+        "entropia": 0.0583,
+        "hot_cold_bias": 0.1079,
+        "covarianza": 0.0604,
+        "lstm": 0.0765,
+        "transformer": 0.0885,
+        "markov": 0.0685,
+        "bayesiano": 0.069,
+        "xgboost": 0.0827,
+        "reinforcement_learning": 0.1151,
+        "monte_carlo": 0.058
       },
       "objetivos_nsga2": [
-        0.9403208327749781,
+        0.9368408223359967,
         1.0,
-        0.99,
+        0.4629629629629629,
         0.8
       ],
-      "score_pareto": 0.9341,
+      "score_pareto": 0.8273,
       "penalizacion": 0.0,
-      "premio_esperado_relativo": 1.034
+      "premio_esperado_relativo": 1.0
+    },
+    {
+      "numeros": [
+        5,
+        16,
+        22,
+        36,
+        37,
+        41
+      ],
+      "indice_confianza": 81.37,
+      "ic_inferior": 80.4,
+      "ic_superior": 97.8,
+      "fecha_generacion": "2026-12-10T20:52:20.092882+00:00",
+      "pesos_por_algoritmo": {
+        "entropia": 0.0583,
+        "hot_cold_bias": 0.1079,
+        "covarianza": 0.0604,
+        "lstm": 0.0765,
+        "transformer": 0.0885,
+        "markov": 0.0685,
+        "bayesiano": 0.069,
+        "xgboost": 0.0827,
+        "reinforcement_learning": 0.1151,
+        "monte_carlo": 0.058
+      },
+      "objetivos_nsga2": [
+        0.917167906142231,
+        0.6666666666666667,
+        1.0,
+        0.8
+      ],
+      "score_pareto": 0.8602,
+      "penalizacion": 0.0,
+      "premio_esperado_relativo": 1.005
     },
     {
       "numeros": [
         2,
         13,
         22,
-        25,
-        33,
-        46
-      ],
-      "indice_confianza": 82.43,
-      "ic_inferior": 82.7,
-      "ic_superior": 99.7,
-      "fecha_generacion": "2026-12-10T10:34:06.273967+00:00",
-      "pesos_por_algoritmo": {
-        "entropia": 0.0614,
-        "hot_cold_bias": 0.1074,
-        "covarianza": 0.0613,
-        "lstm": 0.0778,
-        "transformer": 0.0829,
-        "markov": 0.0663,
-        "bayesiano": 0.0716,
-        "xgboost": 0.0775,
-        "reinforcement_learning": 0.1146,
-        "monte_carlo": 0.0589
-      },
-      "objetivos_nsga2": [
-        0.927958831704791,
-        0.6666666666666667,
-        1.0,
-        0.8
-      ],
-      "score_pareto": 0.8645,
-      "penalizacion": 0.0,
-      "premio_esperado_relativo": 1.0
-    },
-    {
-      "numeros": [
-        1,
-        16,
-        28,
-        35,
+        37,
         41,
         46
       ],
-      "indice_confianza": 82.23,
-      "ic_inferior": 81.7,
-      "ic_superior": 96.7,
-      "fecha_generacion": "2026-12-10T10:34:06.273980+00:00",
+      "indice_confianza": 81.31,
+      "ic_inferior": 81.0,
+      "ic_superior": 97.1,
+      "fecha_generacion": "2026-12-10T20:52:20.092900+00:00",
       "pesos_por_algoritmo": {
-        "entropia": 0.0614,
-        "hot_cold_bias": 0.1074,
-        "covarianza": 0.0613,
-        "lstm": 0.0778,
-        "transformer": 0.0829,
-        "markov": 0.0663,
-        "bayesiano": 0.0716,
-        "xgboost": 0.0775,
-        "reinforcement_learning": 0.1146,
-        "monte_carlo": 0.0589
+        "entropia": 0.0583,
+        "hot_cold_bias": 0.1079,
+        "covarianza": 0.0604,
+        "lstm": 0.0765,
+        "transformer": 0.0885,
+        "markov": 0.0685,
+        "bayesiano": 0.069,
+        "xgboost": 0.0827,
+        "reinforcement_learning": 0.1151,
+        "monte_carlo": 0.058
       },
       "objetivos_nsga2": [
-        0.9452884462345058,
+        0.934880145787481,
         1.0,
-        0.95,
+        0.87,
         0.6
       ],
-      "score_pareto": 0.8881,
-      "penalizacion": 0.0,
-      "premio_esperado_relativo": 1.034
-    },
-    {
-      "numeros": [
-        3,
-        16,
-        22,
-        33,
-        36,
-        41
-      ],
-      "indice_confianza": 81.87,
-      "ic_inferior": 82.9,
-      "ic_superior": 100.0,
-      "fecha_generacion": "2026-12-10T10:34:06.273993+00:00",
-      "pesos_por_algoritmo": {
-        "entropia": 0.0614,
-        "hot_cold_bias": 0.1074,
-        "covarianza": 0.0613,
-        "lstm": 0.0778,
-        "transformer": 0.0829,
-        "markov": 0.0663,
-        "bayesiano": 0.0716,
-        "xgboost": 0.0775,
-        "reinforcement_learning": 0.1146,
-        "monte_carlo": 0.0589
-      },
-      "objetivos_nsga2": [
-        0.9500856453787924,
-        0.6666666666666667,
-        0.98,
-        0.6
-      ],
-      "score_pareto": 0.8294,
-      "penalizacion": 0.0,
-      "premio_esperado_relativo": 1.034
-    },
-    {
-      "numeros": [
-        16,
-        22,
-        28,
-        33,
-        37,
-        46
-      ],
-      "indice_confianza": 81.74,
-      "ic_inferior": 87.7,
-      "ic_superior": 100.0,
-      "fecha_generacion": "2026-12-10T10:34:06.274006+00:00",
-      "pesos_por_algoritmo": {
-        "entropia": 0.0614,
-        "hot_cold_bias": 0.1074,
-        "covarianza": 0.0613,
-        "lstm": 0.0778,
-        "transformer": 0.0829,
-        "markov": 0.0663,
-        "bayesiano": 0.0716,
-        "xgboost": 0.0775,
-        "reinforcement_learning": 0.1146,
-        "monte_carlo": 0.0589
-      },
-      "objetivos_nsga2": [
-        0.7,
-        0.6,
-        0.6,
-        0.6
-      ],
-      "score_pareto": 0.7,
+      "score_pareto": 0.868,
       "penalizacion": 0.0,
       "premio_esperado_relativo": 1.034
     },
     {
       "numeros": [
         9,
-        16,
-        25,
-        31,
-        40,
-        46
-      ],
-      "indice_confianza": 81.69,
-      "ic_inferior": 82.6,
-      "ic_superior": 98.9,
-      "fecha_generacion": "2026-12-10T10:34:06.274015+00:00",
-      "pesos_por_algoritmo": {
-        "entropia": 0.0614,
-        "hot_cold_bias": 0.1074,
-        "covarianza": 0.0613,
-        "lstm": 0.0778,
-        "transformer": 0.0829,
-        "markov": 0.0663,
-        "bayesiano": 0.0716,
-        "xgboost": 0.0775,
-        "reinforcement_learning": 0.1146,
-        "monte_carlo": 0.0589
-      },
-      "objetivos_nsga2": [
-        0.952625402372728,
-        1.0,
-        0.4629629629629629,
-        0.8
-      ],
-      "score_pareto": 0.8336,
-      "penalizacion": 0.0,
-      "premio_esperado_relativo": 1.0
-    },
-    {
-      "numeros": [
-        16,
-        22,
-        33,
+        13,
+        28,
         36,
-        40,
+        37,
         46
       ],
-      "indice_confianza": 81.31,
-      "ic_inferior": 86.7,
-      "ic_superior": 100.0,
-      "fecha_generacion": "2026-12-10T10:34:06.274029+00:00",
+      "indice_confianza": 80.88,
+      "ic_inferior": 81.6,
+      "ic_superior": 98.1,
+      "fecha_generacion": "2026-12-10T20:52:20.092918+00:00",
       "pesos_por_algoritmo": {
-        "entropia": 0.0614,
-        "hot_cold_bias": 0.1074,
-        "covarianza": 0.0613,
-        "lstm": 0.0778,
-        "transformer": 0.0829,
-        "markov": 0.0663,
-        "bayesiano": 0.0716,
-        "xgboost": 0.0775,
-        "reinforcement_learning": 0.1146,
-        "monte_carlo": 0.0589
+        "entropia": 0.0583,
+        "hot_cold_bias": 0.1079,
+        "covarianza": 0.0604,
+        "lstm": 0.0765,
+        "transformer": 0.0885,
+        "markov": 0.0685,
+        "bayesiano": 0.069,
+        "xgboost": 0.0827,
+        "reinforcement_learning": 0.1151,
+        "monte_carlo": 0.058
       },
       "objetivos_nsga2": [
-        0.7,
-        0.6,
-        0.6,
+        0.9411813048967862,
+        0.6666666666666667,
+        0.98,
         0.6
       ],
-      "score_pareto": 0.7,
+      "score_pareto": 0.8258,
       "penalizacion": 0.0,
-      "premio_esperado_relativo": 1.071
+      "premio_esperado_relativo": 1.005
     },
     {
       "numeros": [
-        16,
-        25,
+        3,
+        22,
+        36,
         37,
         40,
-        41,
         46
       ],
-      "indice_confianza": 81.03,
-      "ic_inferior": 86.3,
+      "indice_confianza": 80.36,
+      "ic_inferior": 83.3,
       "ic_superior": 100.0,
-      "fecha_generacion": "2026-12-10T10:34:06.274039+00:00",
+      "fecha_generacion": "2026-12-10T20:52:20.092936+00:00",
       "pesos_por_algoritmo": {
-        "entropia": 0.0614,
-        "hot_cold_bias": 0.1074,
-        "covarianza": 0.0613,
-        "lstm": 0.0778,
-        "transformer": 0.0829,
-        "markov": 0.0663,
-        "bayesiano": 0.0716,
-        "xgboost": 0.0775,
-        "reinforcement_learning": 0.1146,
-        "monte_carlo": 0.0589
+        "entropia": 0.0583,
+        "hot_cold_bias": 0.1079,
+        "covarianza": 0.0604,
+        "lstm": 0.0765,
+        "transformer": 0.0885,
+        "markov": 0.0685,
+        "bayesiano": 0.069,
+        "xgboost": 0.0827,
+        "reinforcement_learning": 0.1151,
+        "monte_carlo": 0.058
       },
       "objetivos_nsga2": [
         0.7,
@@ -1337,168 +1067,98 @@
     },
     {
       "numeros": [
-        9,
-        18,
-        22,
+        16,
         25,
+        28,
+        33,
+        40,
+        46
+      ],
+      "indice_confianza": 80.3,
+      "ic_inferior": 84.9,
+      "ic_superior": 100.0,
+      "fecha_generacion": "2026-12-10T20:52:20.092951+00:00",
+      "pesos_por_algoritmo": {
+        "entropia": 0.0583,
+        "hot_cold_bias": 0.1079,
+        "covarianza": 0.0604,
+        "lstm": 0.0765,
+        "transformer": 0.0885,
+        "markov": 0.0685,
+        "bayesiano": 0.069,
+        "xgboost": 0.0827,
+        "reinforcement_learning": 0.1151,
+        "monte_carlo": 0.058
+      },
+      "objetivos_nsga2": [
+        0.7,
+        0.6,
+        0.6,
+        0.6
+      ],
+      "score_pareto": 0.7,
+      "penalizacion": 0.0,
+      "premio_esperado_relativo": 1.034
+    },
+    {
+      "numeros": [
+        16,
+        25,
+        28,
+        30,
         37,
         46
       ],
-      "indice_confianza": 81.03,
-      "ic_inferior": 83.1,
-      "ic_superior": 99.7,
-      "fecha_generacion": "2026-12-10T10:34:06.274049+00:00",
+      "indice_confianza": 80.02,
+      "ic_inferior": 84.3,
+      "ic_superior": 99.8,
+      "fecha_generacion": "2026-12-10T20:52:20.092966+00:00",
       "pesos_por_algoritmo": {
-        "entropia": 0.0614,
-        "hot_cold_bias": 0.1074,
-        "covarianza": 0.0613,
-        "lstm": 0.0778,
-        "transformer": 0.0829,
-        "markov": 0.0663,
-        "bayesiano": 0.0716,
-        "xgboost": 0.0775,
-        "reinforcement_learning": 0.1146,
-        "monte_carlo": 0.0589
+        "entropia": 0.0583,
+        "hot_cold_bias": 0.1079,
+        "covarianza": 0.0604,
+        "lstm": 0.0765,
+        "transformer": 0.0885,
+        "markov": 0.0685,
+        "bayesiano": 0.069,
+        "xgboost": 0.0827,
+        "reinforcement_learning": 0.1151,
+        "monte_carlo": 0.058
       },
       "objetivos_nsga2": [
-        0.9522631164203909,
-        0.6666666666666667,
-        0.5555555555555556,
-        0.8
+        0.7,
+        0.6,
+        0.6,
+        0.6
       ],
-      "score_pareto": 0.7853,
+      "score_pareto": 0.7,
       "penalizacion": 0.0,
       "premio_esperado_relativo": 1.0
     },
     {
       "numeros": [
         16,
-        24,
-        25,
-        36,
-        37,
-        46
-      ],
-      "indice_confianza": 80.95,
-      "ic_inferior": 84.5,
-      "ic_superior": 100.0,
-      "fecha_generacion": "2026-12-10T10:34:06.274061+00:00",
-      "pesos_por_algoritmo": {
-        "entropia": 0.0614,
-        "hot_cold_bias": 0.1074,
-        "covarianza": 0.0613,
-        "lstm": 0.0778,
-        "transformer": 0.0829,
-        "markov": 0.0663,
-        "bayesiano": 0.0716,
-        "xgboost": 0.0775,
-        "reinforcement_learning": 0.1146,
-        "monte_carlo": 0.0589
-      },
-      "objetivos_nsga2": [
-        0.7,
-        0.6,
-        0.6,
-        0.6
-      ],
-      "score_pareto": 0.7,
-      "penalizacion": 0.0,
-      "premio_esperado_relativo": 0.977
-    },
-    {
-      "numeros": [
         22,
-        25,
+        23,
         33,
         37,
-        40,
         46
       ],
-      "indice_confianza": 80.51,
-      "ic_inferior": 87.4,
+      "indice_confianza": 79.98,
+      "ic_inferior": 83.9,
       "ic_superior": 100.0,
-      "fecha_generacion": "2026-12-10T10:34:06.274071+00:00",
+      "fecha_generacion": "2026-12-10T20:52:20.092979+00:00",
       "pesos_por_algoritmo": {
-        "entropia": 0.0614,
-        "hot_cold_bias": 0.1074,
-        "covarianza": 0.0613,
-        "lstm": 0.0778,
-        "transformer": 0.0829,
-        "markov": 0.0663,
-        "bayesiano": 0.0716,
-        "xgboost": 0.0775,
-        "reinforcement_learning": 0.1146,
-        "monte_carlo": 0.0589
-      },
-      "objetivos_nsga2": [
-        0.7,
-        0.6,
-        0.6,
-        0.6
-      ],
-      "score_pareto": 0.7,
-      "penalizacion": 0.0,
-      "premio_esperado_relativo": 1.071
-    },
-    {
-      "numeros": [
-        9,
-        13,
-        22,
-        25,
-        36,
-        46
-      ],
-      "indice_confianza": 79.77,
-      "ic_inferior": 82.3,
-      "ic_superior": 100.0,
-      "fecha_generacion": "2026-12-10T10:34:06.274081+00:00",
-      "pesos_por_algoritmo": {
-        "entropia": 0.0614,
-        "hot_cold_bias": 0.1074,
-        "covarianza": 0.0613,
-        "lstm": 0.0778,
-        "transformer": 0.0829,
-        "markov": 0.0663,
-        "bayesiano": 0.0716,
-        "xgboost": 0.0775,
-        "reinforcement_learning": 0.1146,
-        "monte_carlo": 0.0589
-      },
-      "objetivos_nsga2": [
-        0.9532971817981059,
-        0.6666666666666667,
-        0.33333333333333337,
-        0.8
-      ],
-      "score_pareto": 0.7413,
-      "penalizacion": 0.0,
-      "premio_esperado_relativo": 1.0
-    },
-    {
-      "numeros": [
-        23,
-        25,
-        28,
-        36,
-        37,
-        46
-      ],
-      "indice_confianza": 79.34,
-      "ic_inferior": 84.6,
-      "ic_superior": 100.0,
-      "fecha_generacion": "2026-12-10T10:34:06.274093+00:00",
-      "pesos_por_algoritmo": {
-        "entropia": 0.0614,
-        "hot_cold_bias": 0.1074,
-        "covarianza": 0.0613,
-        "lstm": 0.0778,
-        "transformer": 0.0829,
-        "markov": 0.0663,
-        "bayesiano": 0.0716,
-        "xgboost": 0.0775,
-        "reinforcement_learning": 0.1146,
-        "monte_carlo": 0.0589
+        "entropia": 0.0583,
+        "hot_cold_bias": 0.1079,
+        "covarianza": 0.0604,
+        "lstm": 0.0765,
+        "transformer": 0.0885,
+        "markov": 0.0685,
+        "bayesiano": 0.069,
+        "xgboost": 0.0827,
+        "reinforcement_learning": 0.1151,
+        "monte_carlo": 0.058
       },
       "objetivos_nsga2": [
         0.7,
@@ -1512,63 +1172,63 @@
     },
     {
       "numeros": [
-        2,
+        3,
         16,
-        25,
-        33,
+        24,
+        37,
         46,
-        49
+        47
       ],
-      "indice_confianza": 78.98,
-      "ic_inferior": 82.0,
-      "ic_superior": 99.2,
-      "fecha_generacion": "2026-12-10T10:34:06.274103+00:00",
+      "indice_confianza": 79.55,
+      "ic_inferior": 82.5,
+      "ic_superior": 99.8,
+      "fecha_generacion": "2026-12-10T20:52:20.092994+00:00",
       "pesos_por_algoritmo": {
-        "entropia": 0.0614,
-        "hot_cold_bias": 0.1074,
-        "covarianza": 0.0613,
-        "lstm": 0.0778,
-        "transformer": 0.0829,
-        "markov": 0.0663,
-        "bayesiano": 0.0716,
-        "xgboost": 0.0775,
-        "reinforcement_learning": 0.1146,
-        "monte_carlo": 0.0589
+        "entropia": 0.0583,
+        "hot_cold_bias": 0.1079,
+        "covarianza": 0.0604,
+        "lstm": 0.0765,
+        "transformer": 0.0885,
+        "markov": 0.0685,
+        "bayesiano": 0.069,
+        "xgboost": 0.0827,
+        "reinforcement_learning": 0.1151,
+        "monte_carlo": 0.058
       },
       "objetivos_nsga2": [
-        0.9452530945424776,
+        0.9428776046483683,
+        0.6666666666666667,
         0.33333333333333337,
-        0.5740740740740741,
         0.8
       ],
-      "score_pareto": 0.7196,
+      "score_pareto": 0.7372,
       "penalizacion": 0.0,
-      "premio_esperado_relativo": 1.034
+      "premio_esperado_relativo": 1.005
     },
     {
       "numeros": [
-        3,
-        16,
         22,
-        28,
+        25,
+        33,
+        36,
         37,
         46
       ],
-      "indice_confianza": 82.13,
-      "ic_inferior": 85.9,
+      "indice_confianza": 79.46,
+      "ic_inferior": 85.5,
       "ic_superior": 100.0,
-      "fecha_generacion": "2026-12-10T10:34:06.274116+00:00",
+      "fecha_generacion": "2026-12-10T20:52:20.093012+00:00",
       "pesos_por_algoritmo": {
-        "entropia": 0.0614,
-        "hot_cold_bias": 0.1074,
-        "covarianza": 0.0613,
-        "lstm": 0.0778,
-        "transformer": 0.0829,
-        "markov": 0.0663,
-        "bayesiano": 0.0716,
-        "xgboost": 0.0775,
-        "reinforcement_learning": 0.1146,
-        "monte_carlo": 0.0589
+        "entropia": 0.0583,
+        "hot_cold_bias": 0.1079,
+        "covarianza": 0.0604,
+        "lstm": 0.0765,
+        "transformer": 0.0885,
+        "markov": 0.0685,
+        "bayesiano": 0.069,
+        "xgboost": 0.0827,
+        "reinforcement_learning": 0.1151,
+        "monte_carlo": 0.058
       },
       "objetivos_nsga2": [
         0.7,
@@ -1577,33 +1237,103 @@
         0.6
       ],
       "score_pareto": 0.7,
+      "penalizacion": 0.0,
+      "premio_esperado_relativo": 1.039
+    },
+    {
+      "numeros": [
+        22,
+        25,
+        37,
+        40,
+        41,
+        46
+      ],
+      "indice_confianza": 79.13,
+      "ic_inferior": 84.7,
+      "ic_superior": 100.0,
+      "fecha_generacion": "2026-12-10T20:52:20.093026+00:00",
+      "pesos_por_algoritmo": {
+        "entropia": 0.0583,
+        "hot_cold_bias": 0.1079,
+        "covarianza": 0.0604,
+        "lstm": 0.0765,
+        "transformer": 0.0885,
+        "markov": 0.0685,
+        "bayesiano": 0.069,
+        "xgboost": 0.0827,
+        "reinforcement_learning": 0.1151,
+        "monte_carlo": 0.058
+      },
+      "objetivos_nsga2": [
+        0.7,
+        0.6,
+        0.6,
+        0.6
+      ],
+      "score_pareto": 0.7,
+      "penalizacion": 0.0,
+      "premio_esperado_relativo": 1.039
+    },
+    {
+      "numeros": [
+        3,
+        13,
+        16,
+        23,
+        40,
+        46
+      ],
+      "indice_confianza": 79.11,
+      "ic_inferior": 81.5,
+      "ic_superior": 97.9,
+      "fecha_generacion": "2026-12-10T20:52:20.093040+00:00",
+      "pesos_por_algoritmo": {
+        "entropia": 0.0583,
+        "hot_cold_bias": 0.1079,
+        "covarianza": 0.0604,
+        "lstm": 0.0765,
+        "transformer": 0.0885,
+        "markov": 0.0685,
+        "bayesiano": 0.069,
+        "xgboost": 0.0827,
+        "reinforcement_learning": 0.1151,
+        "monte_carlo": 0.058
+      },
+      "objetivos_nsga2": [
+        0.9417636926917098,
+        0.6666666666666667,
+        0.40740740740740744,
+        0.8
+      ],
+      "score_pareto": 0.7515,
       "penalizacion": 0.0,
       "premio_esperado_relativo": 1.0
     },
     {
       "numeros": [
         16,
-        22,
-        25,
-        33,
+        35,
+        36,
         37,
+        40,
         46
       ],
-      "indice_confianza": 81.92,
-      "ic_inferior": 86.8,
+      "indice_confianza": 79.04,
+      "ic_inferior": 84.3,
       "ic_superior": 100.0,
-      "fecha_generacion": "2026-12-10T10:34:06.274125+00:00",
+      "fecha_generacion": "2026-12-10T20:52:20.093059+00:00",
       "pesos_por_algoritmo": {
-        "entropia": 0.0614,
-        "hot_cold_bias": 0.1074,
-        "covarianza": 0.0613,
-        "lstm": 0.0778,
-        "transformer": 0.0829,
-        "markov": 0.0663,
-        "bayesiano": 0.0716,
-        "xgboost": 0.0775,
-        "reinforcement_learning": 0.1146,
-        "monte_carlo": 0.0589
+        "entropia": 0.0583,
+        "hot_cold_bias": 0.1079,
+        "covarianza": 0.0604,
+        "lstm": 0.0765,
+        "transformer": 0.0885,
+        "markov": 0.0685,
+        "bayesiano": 0.069,
+        "xgboost": 0.0827,
+        "reinforcement_learning": 0.1151,
+        "monte_carlo": 0.058
       },
       "objetivos_nsga2": [
         0.7,
@@ -1613,40 +1343,75 @@
       ],
       "score_pareto": 0.7,
       "penalizacion": 0.0,
-      "premio_esperado_relativo": 1.034
+      "premio_esperado_relativo": 1.045
     },
     {
       "numeros": [
-        9,
-        16,
-        25,
+        22,
+        24,
+        28,
         36,
         37,
         46
       ],
-      "indice_confianza": 81.74,
-      "ic_inferior": 84.4,
+      "indice_confianza": 78.92,
+      "ic_inferior": 84.1,
       "ic_superior": 100.0,
-      "fecha_generacion": "2026-12-10T10:34:06.274136+00:00",
+      "fecha_generacion": "2026-12-10T20:52:20.093079+00:00",
       "pesos_por_algoritmo": {
-        "entropia": 0.0614,
-        "hot_cold_bias": 0.1074,
-        "covarianza": 0.0613,
-        "lstm": 0.0778,
-        "transformer": 0.0829,
-        "markov": 0.0663,
-        "bayesiano": 0.0716,
-        "xgboost": 0.0775,
-        "reinforcement_learning": 0.1146,
-        "monte_carlo": 0.0589
+        "entropia": 0.0583,
+        "hot_cold_bias": 0.1079,
+        "covarianza": 0.0604,
+        "lstm": 0.0765,
+        "transformer": 0.0885,
+        "markov": 0.0685,
+        "bayesiano": 0.069,
+        "xgboost": 0.0827,
+        "reinforcement_learning": 0.1151,
+        "monte_carlo": 0.058
       },
       "objetivos_nsga2": [
-        0.9529786471913818,
+        0.7,
+        0.6,
+        0.6,
+        0.6
+      ],
+      "score_pareto": 0.7,
+      "penalizacion": 0.0,
+      "premio_esperado_relativo": 1.005
+    },
+    {
+      "numeros": [
+        3,
+        16,
+        27,
+        36,
+        40,
+        41
+      ],
+      "indice_confianza": 78.52,
+      "ic_inferior": 80.5,
+      "ic_superior": 95.3,
+      "fecha_generacion": "2026-12-10T20:52:20.093094+00:00",
+      "pesos_por_algoritmo": {
+        "entropia": 0.0583,
+        "hot_cold_bias": 0.1079,
+        "covarianza": 0.0604,
+        "lstm": 0.0765,
+        "transformer": 0.0885,
+        "markov": 0.0685,
+        "bayesiano": 0.069,
+        "xgboost": 0.0827,
+        "reinforcement_learning": 0.1151,
+        "monte_carlo": 0.058
+      },
+      "objetivos_nsga2": [
+        0.9398819079035338,
         0.6666666666666667,
-        0.40740740740740744,
+        0.5555555555555556,
         0.8
       ],
-      "score_pareto": 0.756,
+      "score_pareto": 0.7804,
       "penalizacion": 0.0,
       "premio_esperado_relativo": 1.005
     }
@@ -1670,7 +1435,7 @@
         16,
         22,
         25,
-        33,
+        28,
         36,
         37,
         40,
@@ -1696,6 +1461,7 @@
     },
     "10": {
       "numeros": [
+        3,
         16,
         22,
         25,
@@ -1704,7 +1470,6 @@
         36,
         37,
         40,
-        41,
         46
       ],
       "combinaciones": 210,
@@ -1712,6 +1477,7 @@
     },
     "11": {
       "numeros": [
+        3,
         16,
         22,
         24,
@@ -1721,7 +1487,6 @@
         36,
         37,
         40,
-        41,
         46
       ],
       "combinaciones": 462,
@@ -1730,16 +1495,16 @@
   },
   "mejoras_activas": [],
   "version_esquema": 2,
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-11",
   "sistema": {
     "pool": [
+      2,
       3,
-      9,
+      13,
       16,
       22,
       25,
       28,
-      33,
       36,
       37,
       40,
@@ -1758,109 +1523,87 @@
   "apuestas": [
     {
       "numeros": [
+        22,
         25,
-        33,
-        36,
-        37,
-        40,
-        41
-      ],
-      "premio_esperado_rel": 1.578
-    },
-    {
-      "numeros": [
-        25,
-        28,
         36,
         37,
         41,
         46
       ],
-      "premio_esperado_rel": 1.534
+      "premio_esperado_rel": 1.527
     },
     {
       "numeros": [
-        9,
         22,
-        33,
+        28,
+        36,
+        37,
+        40,
+        41
+      ],
+      "premio_esperado_rel": 1.509
+    },
+    {
+      "numeros": [
+        13,
+        16,
+        25,
+        36,
+        40,
+        41
+      ],
+      "premio_esperado_rel": 1.434
+    },
+    {
+      "numeros": [
+        3,
+        22,
+        25,
+        36,
+        40,
+        46
+      ],
+      "premio_esperado_rel": 1.408
+    },
+    {
+      "numeros": [
+        3,
+        16,
+        28,
         37,
         40,
         46
       ],
-      "premio_esperado_rel": 1.514
+      "premio_esperado_rel": 1.406
     },
     {
       "numeros": [
+        13,
         16,
         22,
         25,
         28,
-        33,
         37
       ],
-      "premio_esperado_rel": 1.458
+      "premio_esperado_rel": 1.405
     },
     {
       "numeros": [
-        16,
-        22,
+        2,
+        13,
         28,
-        36,
-        40,
-        41
-      ],
-      "premio_esperado_rel": 1.446
-    },
-    {
-      "numeros": [
-        9,
-        25,
-        28,
-        36,
-        40,
-        46
-      ],
-      "premio_esperado_rel": 1.419
-    },
-    {
-      "numeros": [
-        3,
-        16,
-        33,
         40,
         41,
         46
       ],
-      "premio_esperado_rel": 1.416
+      "premio_esperado_rel": 1.393
     },
     {
       "numeros": [
         3,
-        22,
-        28,
-        33,
-        36,
-        46
-      ],
-      "premio_esperado_rel": 1.404
-    },
-    {
-      "numeros": [
-        9,
-        16,
-        28,
-        33,
-        36,
-        41
-      ],
-      "premio_esperado_rel": 1.399
-    },
-    {
-      "numeros": [
-        9,
+        13,
         16,
         22,
-        25,
         41,
         46
       ],
@@ -1868,58 +1611,80 @@
     },
     {
       "numeros": [
-        3,
-        16,
-        25,
+        2,
+        13,
+        22,
         36,
         37,
         46
       ],
-      "premio_esperado_rel": 1.322
+      "premio_esperado_rel": 1.347
     },
     {
       "numeros": [
         3,
-        9,
-        16,
+        13,
+        25,
         28,
+        36,
+        41
+      ],
+      "premio_esperado_rel": 1.344
+    },
+    {
+      "numeros": [
+        2,
+        16,
+        25,
+        28,
+        36,
+        46
+      ],
+      "premio_esperado_rel": 1.312
+    },
+    {
+      "numeros": [
+        2,
+        3,
+        13,
+        25,
         37,
         40
       ],
-      "premio_esperado_rel": 1.32
+      "premio_esperado_rel": 1.262
     },
     {
       "numeros": [
+        2,
         3,
-        9,
-        22,
+        16,
         36,
         37,
         41
       ],
-      "premio_esperado_rel": 1.309
+      "premio_esperado_rel": 1.252
     },
     {
       "numeros": [
+        2,
         3,
-        9,
+        16,
         22,
-        25,
-        33,
+        28,
         40
       ],
-      "premio_esperado_rel": 1.291
+      "premio_esperado_rel": 1.23
     },
     {
       "numeros": [
+        2,
         3,
-        9,
+        22,
         25,
         28,
-        33,
         41
       ],
-      "premio_esperado_rel": 1.285
+      "premio_esperado_rel": 1.223
     }
   ],
   "honestidad": {
@@ -1937,12 +1702,12 @@
         "texto": "Un acierto de 3 garantizado si salen 4 de tus 10 números"
       },
       "pool": [
-        9,
+        3,
+        13,
         16,
         22,
         25,
         28,
-        33,
         36,
         37,
         40,
@@ -1954,47 +1719,47 @@
       "apuestas": [
         {
           "numeros": [
+            13,
+            16,
             22,
             25,
-            28,
-            33,
-            36,
+            40,
             46
           ],
-          "premio_esperado_rel": 1.506
+          "premio_esperado_rel": 1.423
         },
         {
           "numeros": [
-            9,
+            16,
             22,
-            33,
+            25,
+            28,
+            36,
+            46
+          ],
+          "premio_esperado_rel": 1.399
+        },
+        {
+          "numeros": [
+            3,
+            16,
+            28,
             36,
             37,
             40
           ],
-          "premio_esperado_rel": 1.45
+          "premio_esperado_rel": 1.351
         },
         {
           "numeros": [
-            16,
+            3,
+            13,
             22,
             25,
-            28,
-            40,
-            46
-          ],
-          "premio_esperado_rel": 1.438
-        },
-        {
-          "numeros": [
-            9,
-            16,
-            25,
-            28,
             37,
             46
           ],
-          "premio_esperado_rel": 1.35
+          "premio_esperado_rel": 1.344
         }
       ],
       "esperado_por_sorteo": {
@@ -2014,13 +1779,13 @@
         "texto": "Un acierto de 4 garantizado si salen 5 de tus 12 números"
       },
       "pool": [
+        2,
         3,
-        9,
+        13,
         16,
         22,
         25,
         28,
-        33,
         36,
         37,
         40,
@@ -2033,109 +1798,87 @@
       "apuestas": [
         {
           "numeros": [
+            22,
             25,
-            33,
-            36,
-            37,
-            40,
-            41
-          ],
-          "premio_esperado_rel": 1.578
-        },
-        {
-          "numeros": [
-            25,
-            28,
             36,
             37,
             41,
             46
           ],
-          "premio_esperado_rel": 1.534
+          "premio_esperado_rel": 1.527
         },
         {
           "numeros": [
-            9,
             22,
-            33,
+            28,
+            36,
+            37,
+            40,
+            41
+          ],
+          "premio_esperado_rel": 1.509
+        },
+        {
+          "numeros": [
+            13,
+            16,
+            25,
+            36,
+            40,
+            41
+          ],
+          "premio_esperado_rel": 1.434
+        },
+        {
+          "numeros": [
+            3,
+            22,
+            25,
+            36,
+            40,
+            46
+          ],
+          "premio_esperado_rel": 1.408
+        },
+        {
+          "numeros": [
+            3,
+            16,
+            28,
             37,
             40,
             46
           ],
-          "premio_esperado_rel": 1.514
+          "premio_esperado_rel": 1.406
         },
         {
           "numeros": [
+            13,
             16,
             22,
             25,
             28,
-            33,
             37
           ],
-          "premio_esperado_rel": 1.458
+          "premio_esperado_rel": 1.405
         },
         {
           "numeros": [
-            16,
-            22,
+            2,
+            13,
             28,
-            36,
-            40,
-            41
-          ],
-          "premio_esperado_rel": 1.446
-        },
-        {
-          "numeros": [
-            9,
-            25,
-            28,
-            36,
-            40,
-            46
-          ],
-          "premio_esperado_rel": 1.419
-        },
-        {
-          "numeros": [
-            3,
-            16,
-            33,
             40,
             41,
             46
           ],
-          "premio_esperado_rel": 1.416
+          "premio_esperado_rel": 1.393
         },
         {
           "numeros": [
             3,
-            22,
-            28,
-            33,
-            36,
-            46
-          ],
-          "premio_esperado_rel": 1.404
-        },
-        {
-          "numeros": [
-            9,
-            16,
-            28,
-            33,
-            36,
-            41
-          ],
-          "premio_esperado_rel": 1.399
-        },
-        {
-          "numeros": [
-            9,
+            13,
             16,
             22,
-            25,
             41,
             46
           ],
@@ -2143,58 +1886,80 @@
         },
         {
           "numeros": [
-            3,
-            16,
-            25,
+            2,
+            13,
+            22,
             36,
             37,
             46
           ],
-          "premio_esperado_rel": 1.322
+          "premio_esperado_rel": 1.347
         },
         {
           "numeros": [
             3,
-            9,
-            16,
+            13,
+            25,
             28,
+            36,
+            41
+          ],
+          "premio_esperado_rel": 1.344
+        },
+        {
+          "numeros": [
+            2,
+            16,
+            25,
+            28,
+            36,
+            46
+          ],
+          "premio_esperado_rel": 1.312
+        },
+        {
+          "numeros": [
+            2,
+            3,
+            13,
+            25,
             37,
             40
           ],
-          "premio_esperado_rel": 1.32
+          "premio_esperado_rel": 1.262
         },
         {
           "numeros": [
+            2,
             3,
-            9,
-            22,
+            16,
             36,
             37,
             41
           ],
-          "premio_esperado_rel": 1.309
+          "premio_esperado_rel": 1.252
         },
         {
           "numeros": [
+            2,
             3,
-            9,
+            16,
             22,
-            25,
-            33,
+            28,
             40
           ],
-          "premio_esperado_rel": 1.291
+          "premio_esperado_rel": 1.23
         },
         {
           "numeros": [
+            2,
             3,
-            9,
+            22,
             25,
             28,
-            33,
             41
           ],
-          "premio_esperado_rel": 1.285
+          "premio_esperado_rel": 1.223
         }
       ],
       "esperado_por_sorteo": {
@@ -2214,13 +1979,13 @@
         "texto": "Un acierto de 4 garantizado si salen 4 de tus 12 números"
       },
       "pool": [
+        2,
         3,
-        9,
+        13,
         16,
         22,
         25,
         28,
-        33,
         36,
         37,
         40,
@@ -2233,322 +1998,212 @@
       "apuestas": [
         {
           "numeros": [
-            33,
+            28,
             36,
             37,
             40,
             41,
             46
           ],
-          "premio_esperado_rel": 1.624
+          "premio_esperado_rel": 1.555
         },
         {
           "numeros": [
+            16,
             22,
-            25,
             37,
             40,
             41,
             46
           ],
-          "premio_esperado_rel": 1.574
+          "premio_esperado_rel": 1.522
         },
         {
           "numeros": [
+            13,
             25,
             28,
-            33,
-            36,
-            37,
-            40
-          ],
-          "premio_esperado_rel": 1.559
-        },
-        {
-          "numeros": [
-            16,
-            28,
-            33,
             36,
             41,
-            46
-          ],
-          "premio_esperado_rel": 1.534
-        },
-        {
-          "numeros": [
-            16,
-            25,
-            28,
-            33,
-            37,
-            40
-          ],
-          "premio_esperado_rel": 1.533
-        },
-        {
-          "numeros": [
-            22,
-            25,
-            33,
-            36,
-            37,
-            46
-          ],
-          "premio_esperado_rel": 1.518
-        },
-        {
-          "numeros": [
-            16,
-            22,
-            28,
-            37,
-            41,
-            46
-          ],
-          "premio_esperado_rel": 1.506
-        },
-        {
-          "numeros": [
-            16,
-            22,
-            28,
-            37,
-            40,
             46
           ],
           "premio_esperado_rel": 1.504
         },
         {
           "numeros": [
+            13,
             16,
+            25,
+            37,
+            41,
+            46
+          ],
+          "premio_esperado_rel": 1.492
+        },
+        {
+          "numeros": [
+            13,
+            16,
+            25,
+            37,
+            40,
+            46
+          ],
+          "premio_esperado_rel": 1.491
+        },
+        {
+          "numeros": [
             22,
-            33,
+            25,
+            28,
             36,
             37,
             40
           ],
-          "premio_esperado_rel": 1.501
+          "premio_esperado_rel": 1.489
         },
         {
           "numeros": [
-            16,
+            3,
+            25,
+            37,
+            40,
+            41,
+            46
+          ],
+          "premio_esperado_rel": 1.466
+        },
+        {
+          "numeros": [
+            13,
             22,
             25,
-            33,
-            36,
+            28,
+            37,
             40
           ],
-          "premio_esperado_rel": 1.486
+          "premio_esperado_rel": 1.462
         },
         {
           "numeros": [
-            3,
-            28,
-            33,
-            37,
-            41,
-            46
-          ],
-          "premio_esperado_rel": 1.476
-        },
-        {
-          "numeros": [
-            9,
-            28,
-            37,
-            40,
-            41,
-            46
-          ],
-          "premio_esperado_rel": 1.476
-        },
-        {
-          "numeros": [
-            3,
-            22,
-            33,
-            37,
-            41,
-            46
-          ],
-          "premio_esperado_rel": 1.469
-        },
-        {
-          "numeros": [
-            9,
-            25,
-            33,
-            36,
-            40,
-            41
-          ],
-          "premio_esperado_rel": 1.458
-        },
-        {
-          "numeros": [
-            9,
-            22,
-            28,
-            33,
-            40,
-            46
-          ],
-          "premio_esperado_rel": 1.449
-        },
-        {
-          "numeros": [
-            9,
+            2,
             25,
             28,
-            33,
             37,
-            41
+            41,
+            46
           ],
-          "premio_esperado_rel": 1.444
+          "premio_esperado_rel": 1.45
         },
         {
           "numeros": [
+            13,
             16,
-            22,
-            25,
             28,
-            41,
-            46
+            36,
+            37,
+            40
           ],
-          "premio_esperado_rel": 1.439
+          "premio_esperado_rel": 1.433
         },
         {
           "numeros": [
-            3,
-            28,
+            2,
+            25,
             36,
             37,
             40,
             46
           ],
-          "premio_esperado_rel": 1.428
+          "premio_esperado_rel": 1.424
         },
         {
           "numeros": [
+            13,
             16,
             22,
             25,
+            41,
+            46
+          ],
+          "premio_esperado_rel": 1.424
+        },
+        {
+          "numeros": [
+            13,
+            16,
+            22,
             28,
             36,
             40
           ],
-          "premio_esperado_rel": 1.428
+          "premio_esperado_rel": 1.415
         },
         {
           "numeros": [
-            9,
+            13,
             16,
-            33,
-            40,
-            41,
-            46
-          ],
-          "premio_esperado_rel": 1.423
-        },
-        {
-          "numeros": [
-            9,
-            25,
-            28,
-            36,
-            40,
-            46
-          ],
-          "premio_esperado_rel": 1.419
-        },
-        {
-          "numeros": [
-            9,
             22,
             25,
             36,
-            41,
-            46
+            40
           ],
-          "premio_esperado_rel": 1.414
+          "premio_esperado_rel": 1.413
         },
         {
           "numeros": [
-            3,
-            25,
-            28,
-            33,
-            41,
-            46
-          ],
-          "premio_esperado_rel": 1.412
-        },
-        {
-          "numeros": [
-            3,
             16,
-            33,
+            22,
+            28,
+            36,
             37,
+            46
+          ],
+          "premio_esperado_rel": 1.413
+        },
+        {
+          "numeros": [
+            3,
+            22,
+            25,
+            36,
             40,
-            41
+            46
           ],
           "premio_esperado_rel": 1.408
         },
         {
           "numeros": [
-            3,
+            2,
             16,
-            25,
-            33,
-            40,
-            46
-          ],
-          "premio_esperado_rel": 1.399
-        },
-        {
-          "numeros": [
-            9,
-            16,
-            22,
-            33,
+            28,
             37,
+            41,
             46
           ],
-          "premio_esperado_rel": 1.399
+          "premio_esperado_rel": 1.406
         },
         {
           "numeros": [
             3,
-            25,
-            28,
-            36,
-            40,
-            41
-          ],
-          "premio_esperado_rel": 1.396
-        },
-        {
-          "numeros": [
-            9,
             22,
             28,
             36,
-            37,
+            40,
             41
           ],
-          "premio_esperado_rel": 1.396
+          "premio_esperado_rel": 1.393
         },
         {
           "numeros": [
-            9,
-            16,
-            25,
+            2,
+            13,
+            28,
             37,
             40,
             41
           ],
-          "premio_esperado_rel": 1.391
+          "premio_esperado_rel": 1.384
         },
         {
           "numeros": [
@@ -2557,86 +2212,97 @@
             25,
             28,
             37,
-            46
-          ],
-          "premio_esperado_rel": 1.382
-        },
-        {
-          "numeros": [
-            16,
-            22,
-            25,
-            28,
-            36,
-            37
+            41
           ],
           "premio_esperado_rel": 1.378
         },
         {
           "numeros": [
-            9,
-            16,
-            22,
-            25,
-            33,
-            41
-          ],
-          "premio_esperado_rel": 1.376
-        },
-        {
-          "numeros": [
             3,
             16,
             22,
             36,
-            40,
+            41,
             46
+          ],
+          "premio_esperado_rel": 1.366
+        },
+        {
+          "numeros": [
+            13,
+            16,
+            22,
+            25,
+            36,
+            37
           ],
           "premio_esperado_rel": 1.365
         },
         {
           "numeros": [
             3,
-            22,
+            13,
             28,
-            36,
-            37,
+            40,
+            41,
             46
           ],
-          "premio_esperado_rel": 1.362
+          "premio_esperado_rel": 1.361
         },
         {
           "numeros": [
-            3,
-            22,
-            28,
-            33,
-            40,
-            41
-          ],
-          "premio_esperado_rel": 1.357
-        },
-        {
-          "numeros": [
-            9,
+            2,
+            13,
             16,
+            36,
+            40,
+            46
+          ],
+          "premio_esperado_rel": 1.356
+        },
+        {
+          "numeros": [
+            2,
             22,
+            25,
             36,
             40,
             41
           ],
-          "premio_esperado_rel": 1.354
+          "premio_esperado_rel": 1.356
         },
         {
           "numeros": [
-            3,
+            2,
+            13,
             16,
-            22,
+            25,
             28,
-            33,
             37
           ],
-          "premio_esperado_rel": 1.35
+          "premio_esperado_rel": 1.353
+        },
+        {
+          "numeros": [
+            2,
+            22,
+            25,
+            28,
+            41,
+            46
+          ],
+          "premio_esperado_rel": 1.353
+        },
+        {
+          "numeros": [
+            2,
+            13,
+            16,
+            22,
+            41,
+            46
+          ],
+          "premio_esperado_rel": 1.349
         },
         {
           "numeros": [
@@ -2652,76 +2318,109 @@
         {
           "numeros": [
             3,
-            16,
+            13,
             22,
-            25,
-            41,
-            46
-          ],
-          "premio_esperado_rel": 1.343
-        },
-        {
-          "numeros": [
-            3,
-            22,
-            25,
-            28,
-            33,
-            36
-          ],
-          "premio_esperado_rel": 1.343
-        },
-        {
-          "numeros": [
-            9,
-            16,
-            25,
             36,
             37,
             46
           ],
-          "premio_esperado_rel": 1.328
+          "premio_esperado_rel": 1.348
         },
         {
           "numeros": [
             3,
-            9,
-            33,
-            36,
+            13,
+            22,
             37,
-            40
-          ],
-          "premio_esperado_rel": 1.327
-        },
-        {
-          "numeros": [
-            3,
-            9,
-            22,
-            36,
-            41,
-            46
-          ],
-          "premio_esperado_rel": 1.324
-        },
-        {
-          "numeros": [
-            3,
-            9,
-            22,
-            33,
-            36,
+            40,
             41
           ],
-          "premio_esperado_rel": 1.323
+          "premio_esperado_rel": 1.347
         },
         {
           "numeros": [
             3,
-            9,
+            16,
+            25,
             28,
             40,
-            41,
+            46
+          ],
+          "premio_esperado_rel": 1.347
+        },
+        {
+          "numeros": [
+            3,
+            13,
+            16,
+            28,
+            37,
+            46
+          ],
+          "premio_esperado_rel": 1.346
+        },
+        {
+          "numeros": [
+            2,
+            13,
+            22,
+            36,
+            37,
+            41
+          ],
+          "premio_esperado_rel": 1.343
+        },
+        {
+          "numeros": [
+            3,
+            13,
+            16,
+            36,
+            40,
+            41
+          ],
+          "premio_esperado_rel": 1.343
+        },
+        {
+          "numeros": [
+            2,
+            16,
+            22,
+            25,
+            37,
+            46
+          ],
+          "premio_esperado_rel": 1.342
+        },
+        {
+          "numeros": [
+            2,
+            13,
+            22,
+            28,
+            40,
+            46
+          ],
+          "premio_esperado_rel": 1.341
+        },
+        {
+          "numeros": [
+            2,
+            16,
+            25,
+            28,
+            40,
+            41
+          ],
+          "premio_esperado_rel": 1.33
+        },
+        {
+          "numeros": [
+            2,
+            16,
+            25,
+            36,
+            37,
             46
           ],
           "premio_esperado_rel": 1.321
@@ -2729,79 +2428,145 @@
         {
           "numeros": [
             3,
-            9,
-            25,
-            33,
-            36,
-            46
-          ],
-          "premio_esperado_rel": 1.32
-        },
-        {
-          "numeros": [
-            3,
-            9,
-            25,
-            33,
-            37,
+            13,
+            16,
+            22,
+            28,
             41
           ],
           "premio_esperado_rel": 1.32
         },
         {
           "numeros": [
-            3,
-            9,
+            2,
+            16,
             22,
             25,
+            28,
+            36
+          ],
+          "premio_esperado_rel": 1.315
+        },
+        {
+          "numeros": [
+            2,
+            3,
+            25,
+            40,
+            41,
+            46
+          ],
+          "premio_esperado_rel": 1.273
+        },
+        {
+          "numeros": [
+            2,
+            3,
+            28,
+            36,
             37,
             40
           ],
-          "premio_esperado_rel": 1.317
+          "premio_esperado_rel": 1.271
         },
         {
           "numeros": [
+            2,
             3,
-            9,
             16,
-            28,
-            33,
-            36
+            22,
+            37,
+            40
           ],
-          "premio_esperado_rel": 1.297
+          "premio_esperado_rel": 1.262
         },
         {
           "numeros": [
+            2,
             3,
-            9,
-            16,
-            28,
+            13,
+            25,
             37,
             46
           ],
-          "premio_esperado_rel": 1.285
+          "premio_esperado_rel": 1.257
         },
         {
           "numeros": [
+            2,
             3,
-            9,
             16,
             28,
+            36,
+            41
+          ],
+          "premio_esperado_rel": 1.257
+        },
+        {
+          "numeros": [
+            2,
+            3,
+            16,
+            36,
+            41,
+            46
+          ],
+          "premio_esperado_rel": 1.255
+        },
+        {
+          "numeros": [
+            2,
+            3,
+            22,
+            28,
+            37,
+            41
+          ],
+          "premio_esperado_rel": 1.252
+        },
+        {
+          "numeros": [
+            2,
+            3,
+            22,
+            28,
+            36,
+            46
+          ],
+          "premio_esperado_rel": 1.248
+        },
+        {
+          "numeros": [
+            2,
+            3,
+            13,
+            25,
+            28,
+            36
+          ],
+          "premio_esperado_rel": 1.233
+        },
+        {
+          "numeros": [
+            2,
+            3,
+            13,
+            25,
             40,
             41
           ],
-          "premio_esperado_rel": 1.276
+          "premio_esperado_rel": 1.222
         },
         {
           "numeros": [
+            2,
             3,
-            9,
+            13,
             16,
             22,
-            25,
-            28
+            25
           ],
-          "premio_esperado_rel": 1.262
+          "premio_esperado_rel": 1.215
         }
       ],
       "esperado_por_sorteo": {
